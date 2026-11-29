@@ -5773,7 +5773,8 @@ def export_xlsx(opportunities: list[Opportunity], stats: dict,
     ws2.append(["threshold_margin", f"{threshold:.0%}"])
     ws2.append(["hub_fee_rate", f"{hub_fee_rate:.0%}"])
     ws2.append(["margin_basis", "margem sobre a VENDA (ct_economics); Hub só nas colunas líquidas"])
-    ws2.append(["scanned_at", now_iso()])
+    if "scanned_at" not in stats:                              # não atropela a hora real do scan
+        ws2.append(["scanned_at", now_iso()])
     ws2.column_dimensions["A"].width = 30
     ws2.column_dimensions["B"].width = 20
     for cell in ws2[1]:
