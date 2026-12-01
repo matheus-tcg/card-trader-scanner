@@ -8,7 +8,7 @@ referência continua sendo o TCGplayer (pokemontcg.io / tcgcsv). 50 = neutro;
 >50 = Double Holo otimista; <50 = pessimista.
 
 Fonte dos dados: o JSON canônico produzido por
-`~/scanners-commons/tooling/doubleholo_signals.py ingest --json`, que normaliza o
+`~/tcg/scanners-commons/tooling/doubleholo_signals.py ingest --json`, que normaliza o
 que o DOM-scraper raspa da sessão premium logada. **A nota `dh_score` é calculada
 UMA ÚNICA VEZ no pipeline (single source) e vem pronta no JSON** — este módulo só
 a LÊ (não recalcula, pra não haver fórmulas que divergem entre repos).

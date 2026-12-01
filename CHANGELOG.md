@@ -1,7 +1,7 @@
 # CardTrader Scanner Stack — Changelog
 
 Mudanças cumulativas do `cardtrader_scanner.py` + `cardtrader_postprocess.py`.
-Sob git desde 2026-05-13 (`matheuscllm-lgtm/card-trader-scanner`); CHANGELOG
+Sob git desde 2026-05-13 (`matheus-tcg/card-trader-scanner`); CHANGELOG
 mantido como narrativa adicional além dos commits.
 
 ## 2026-10-03 — v2.29: `--language` no scanner + `--ratio-column`/`--min-ratio` no postprocess (scan de ofertas em chinês)
