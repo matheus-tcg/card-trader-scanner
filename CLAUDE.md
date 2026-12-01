@@ -1070,3 +1070,10 @@ CHANGELOG/cabeçalho e (b) discrepância skill↔código do
 `--max-consecutive-misses` foram fechadas em 2026-07-20. Backlog registrado:
 extrair o núcleo comum `ct_tcg_core.py` pros scanners paralelos dbs/op (ver
 seção do `op_scanner.py`).
+
+
+## Autonomia do Claude (operador, 30/11/2026)
+
+**Clique final:** quando o Claude não puder concluir uma ação sozinho, ele prepara tudo e preenche os dados necessários, deixando só o clique final de confirmação para o operador, que é a decisão final.
+
+**PR e merge:** abrir PR e fazer merge estão autorizados sem pedir, desde que o teste passe e a varredura de dados sensíveis esteja limpa. Parar e perguntar só se achar dado de paciente, chave ou token, se o teste falhar, ou se a mudança apagar arquivo importante.
