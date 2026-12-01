@@ -31,7 +31,7 @@ aponta onde dá pra comprar barato na Europa e revender caro. É o caminho
 
 ## 🛰️ Convenções da frota (cross-scanner)
 
-> **Manual completo** (repo público): https://github.com/matheuscllm-lgtm/scanners-commons — erros comuns, referências de preço, chaves, GitHub Actions e modelo de entrega de TODOS os scanners. Cópia-mestra local (PC do operador): `C:\Users\mathe\scanners-commons\`.
+> **Manual completo** (repo público): https://github.com/matheus-tcg/scanners-commons — erros comuns, referências de preço, chaves, GitHub Actions e modelo de entrega de TODOS os scanners. Cópia-mestra local (PC do operador): `C:\Users\mathe\tcg\scanners-commons\`.
 
 Invariantes que valem para TODOS os scanners:
 
@@ -56,10 +56,10 @@ Erros recorrentes (3 famílias — detalhe no manual):
 
 ## Onde mora o programa (importante)
 
-- **Pasta oficial (PC do operador):** `C:\Users\mathe\card-trader-scanner` —
+- **Pasta oficial (PC do operador):** `C:\Users\mathe\tcg\card-trader-scanner` —
   no **disco do computador** (HD local), fora do Google Drive.
 - Existe uma **cópia na nuvem** no GitHub (um site que guarda código), no
-  endereço `github.com/matheuscllm-lgtm/card-trader-scanner`. As duas se
+  endereço `github.com/matheus-tcg/card-trader-scanner`. As duas se
   espelham. Sessões Claude Code na nuvem trabalham num **clone** (cópia
   baixada) desse repo.
 

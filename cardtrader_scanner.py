@@ -435,7 +435,7 @@ TIMEOUT = 30
 TCGCSV_BASE = "https://tcgcsv.com/tcgplayer/3"
 TCGCSV_USER_AGENT = (
     "card-trader-scanner/2.23 "
-    "(+github.com/matheuscllm-lgtm/card-trader-scanner)"
+    "(+github.com/matheus-tcg/card-trader-scanner)"
 )
 
 # setcode pokemontcg.io → abreviação tcgcsv (campo `abbreviation` em /groups).
